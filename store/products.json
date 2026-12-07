@@ -1,0 +1,98 @@
+[
+  {
+    "title": "سماعات لاسلكية بصوت واضح",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80",
+    "price": "39.99 ر.س",
+    "category": "electronics",
+    "affiliateUrl": "PUT_MY_AFFILIATE_LINK_HERE",
+    "featured": true
+  },
+  {
+    "title": "ساعة ذكية لمتابعة نشاطك",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80",
+    "price": "89.00 ر.س",
+    "category": "electronics",
+    "affiliateUrl": "PUT_MY_AFFILIATE_LINK_HERE",
+    "featured": true
+  },
+  {
+    "title": "مصباح مكتبي بتصميم عصري",
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=80",
+    "price": "54.50 ر.س",
+    "category": "home",
+    "affiliateUrl": "PUT_MY_AFFILIATE_LINK_HERE",
+    "featured": true
+  },
+  {
+    "title": "حقيبة يومية أنيقة وخفيفة",
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=80",
+    "price": "72.00 ر.س",
+    "category": "fashion",
+    "affiliateUrl": "PUT_MY_AFFILIATE_LINK_HERE",
+    "featured": true
+  },
+  {
+    "title": "مكبر صوت محمول للرحلات",
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=800&q=80",
+    "price": "46.90 ر.س",
+    "category": "electronics",
+    "affiliateUrl": "PUT_MY_AFFILIATE_LINK_HERE",
+    "featured": false
+  },
+  {
+    "title": "حامل هاتف قابل للتعديل",
+    "image": "https://images.unsplash.com/photo-1512499617640-c74ae3a79d37?auto=format&fit=crop&w=800&q=80",
+    "price": "18.75 ر.س",
+    "category": "electronics",
+    "affiliateUrl": "PUT_MY_AFFILIATE_LINK_HERE",
+    "featured": false
+  },
+  {
+    "title": "مزهرية خزفية بلمسة فنية",
+    "image": "https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=800&q=80",
+    "price": "33.00 ر.س",
+    "category": "home",
+    "affiliateUrl": "PUT_MY_AFFILIATE_LINK_HERE",
+    "featured": false
+  },
+  {
+    "title": "وسادة ديكور ناعمة للمنزل",
+    "image": "https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=800&q=80",
+    "price": "42.00 ر.س",
+    "category": "home",
+    "affiliateUrl": "PUT_MY_AFFILIATE_LINK_HERE",
+    "featured": false
+  },
+  {
+    "title": "مجموعة فرش مكياج ناعمة",
+    "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=80",
+    "price": "27.50 ر.س",
+    "category": "beauty",
+    "affiliateUrl": "PUT_MY_AFFILIATE_LINK_HERE",
+    "featured": false
+  },
+  {
+    "title": "مرآة صغيرة بإضاءة عملية",
+    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=80",
+    "price": "61.00 ر.س",
+    "category": "beauty",
+    "affiliateUrl": "PUT_MY_AFFILIATE_LINK_HERE",
+    "featured": false
+  },
+  {
+    "title": "نظارة شمسية بإطار كلاسيكي",
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=800&q=80",
+    "price": "36.00 ر.س",
+    "category": "fashion",
+    "affiliateUrl": "PUT_MY_AFFILIATE_LINK_HERE",
+    "featured": false
+  },
+  {
+    "title": "وشاح ناعم بألوان جميلة",
+    "image": "https://images.unsplash.com/photo-1601924994987-69e26d50dc26?auto=format&fit=crop&w=800&q=80",
+    "price": "29.95 ر.س",
+    "category": "fashion",
+    "affiliateUrl": "PUT_MY_AFFILIATE_LINK_HERE",
+    "featured": false
+  }
+]

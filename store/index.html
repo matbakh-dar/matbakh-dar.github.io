@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f2">
+  <title>أفضل عروض علي إكسبريس | اختيارات مميزة</title>
+  <meta name="description" content="اكتشف أفضل عروض علي إكسبريس المختارة بعناية في الإلكترونيات والمنزل والجمال والأزياء. تسوّق بسهولة واعثر على منتجات تناسبك.">
+  <link rel="canonical" href="https://matbakh-dar.github.io/store/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_AR">
+  <meta property="og:title" content="أفضل عروض علي إكسبريس | اختيارات مميزة">
+  <meta property="og:description" content="منتجات وعروض مختارة في مكان واحد: الإلكترونيات والمنزل والجمال والأزياء.">
+  <meta property="og:url" content="https://matbakh-dar.github.io/store/">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1200&h=630&q=80">
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="أفضل عروض علي إكسبريس - الصفحة الرئيسية">
+        <span class="brand-mark" aria-hidden="true">ع</span>
+        <span>أفضل عروض <b>علي إكسبريس</b></span>
+      </a>
+      <span class="header-note">اختيارات ذكية، وتسوق أسهل</span>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true">✦</span> اختيرت لك بعناية</p>
+        <h1 id="page-title">اكتشف شيئًا <span>تحبه</span></h1>
+        <p class="hero-description">أفكار جميلة وعروض مميزة من علي إكسبريس، في مكان واحد.</p>
+        <label class="search-wrap" for="product-search">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="product-search" type="search" placeholder="ابحث عن منتج..." autocomplete="off">
+          <span class="search-hint" aria-hidden="true">بحث</span>
+        </label>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+        <div class="hero-bag">✿</div><span class="spark spark-one">✦</span><span class="spark spark-two">✧</span>
+        <span class="hero-caption">اختيارات تستحق</span>
+      </div>
+    </section>
+
+    <section class="container section best-section" aria-labelledby="best-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">الأكثر تفضيلًا</p><h2 id="best-title">الأكثر مبيعًا <span class="heading-star" aria-hidden="true">✦</span></h2></div>
+        <p class="section-subtitle">منتجات لفتت الأنظار وتستحق اكتشافها</p>
+      </div>
+      <div id="featured-grid" class="product-grid" aria-live="polite" aria-label="المنتجات الأكثر مبيعًا">
+        <p class="status-message">جارٍ تحميل المنتجات...</p>
+      </div>
+    </section>
+
+    <section class="container section catalog-section" aria-labelledby="catalog-title">
+      <div class="section-heading catalog-heading">
+        <div><p class="eyebrow">تسوّق حسب ذوقك</p><h2 id="catalog-title">تصفّح المنتجات</h2></div>
+        <span id="result-count" class="result-count" aria-live="polite"></span>
+      </div>
+      <nav class="filters" aria-label="تصفية المنتجات حسب الفئة">
+        <button class="filter-button is-active" type="button" data-category="all" aria-pressed="true">الكل</button>
+        <button class="filter-button" type="button" data-category="electronics" aria-pressed="false">إلكترونيات</button>
+        <button class="filter-button" type="button" data-category="home" aria-pressed="false">المنزل</button>
+        <button class="filter-button" type="button" data-category="beauty" aria-pressed="false">الجمال</button>
+        <button class="filter-button" type="button" data-category="fashion" aria-pressed="false">الأزياء</button>
+      </nav>
+      <div id="products-grid" class="product-grid" aria-live="polite" aria-label="جميع المنتجات">
+        <p class="status-message">جارٍ تحميل المنتجات...</p>
+      </div>
+      <p id="empty-state" class="empty-state" hidden>لم نعثر على منتجات تطابق بحثك. جرّب كلمة أخرى.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="./"><span class="brand-mark" aria-hidden="true">ع</span><span>أفضل عروض <b>علي إكسبريس</b></span></a>
+      <p class="disclosure">هذا الموقع يحتوي على روابط تابعة وقد نحصل على عمولة عند الشراء دون أي تكلفة إضافية عليك</p>
+      <p class="copyright">© <span id="current-year"></span> أفضل عروض علي إكسبريس</p>
+    </div>
+  </footer>
+</body>
+</html>

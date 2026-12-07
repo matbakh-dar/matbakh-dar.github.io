@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://matbakh-dar.github.io/store/sitemap.xml
